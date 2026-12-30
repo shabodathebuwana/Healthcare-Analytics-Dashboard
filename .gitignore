@@ -1,0 +1,10 @@
+dataset/
+synthea_sample_data_cs*/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
